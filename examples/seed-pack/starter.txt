@@ -1,0 +1,109 @@
+【第 1 条 / 共 10 条】
+种子编号（Seed ID）：starter-desk-01
+精准中文品名（Chinese Product Name）：桌边夹式耳机挂钩
+产品识别特征（Product Clue）：带螺杆夹座，夹在桌板边缘；挂臂向桌外伸出。
+类目提示（Category Hint）：办公配件 / 耳机收纳
+主俄语查询词（Primary Russian Query）：держатель для наушников с зажимом на стол
+备用俄语查询词（Alternative Russian Query）：крючок для наушников на струбцине
+必须包含词（Required Terms）：для наушников
+排除词（Negative Terms）：настенная полка；напольная стойка
+审核状态（Review Status）：example
+
+【第 2 条 / 共 10 条】
+种子编号（Seed ID）：starter-storage-02
+精准中文品名（Chinese Product Name）：抽屉伸缩分隔板
+产品识别特征（Product Clue）：长条隔板由两段套合，伸缩改变长度，两端顶住抽屉内壁。
+类目提示（Category Hint）：家居收纳 / 抽屉分隔
+主俄语查询词（Primary Russian Query）：раздвижной разделитель для ящика
+备用俄语查询词（Alternative Russian Query）：телескопическая перегородка для выдвижного ящика
+必须包含词（Required Terms）：для ящика
+排除词（Negative Terms）：лоток для столовых приборов；короб с крышкой
+审核状态（Review Status）：example
+
+【第 3 条 / 共 10 条】
+种子编号（Seed ID）：starter-reading-03
+精准中文品名（Chinese Product Name）：带压页臂的折叠阅读架
+产品识别特征（Product Clue）：倾斜背板底部带两根压页臂，背后支架可折起。
+类目提示（Category Hint）：文具 / 阅读支架
+主俄语查询词（Primary Russian Query）：складная подставка для книг с держателями страниц
+备用俄语查询词（Alternative Russian Query）：настольная подставка для чтения с зажимами для страниц
+必须包含词（Required Terms）：для книг
+排除词（Negative Terms）：книжный шкаф；настенная полка
+审核状态（Review Status）：example
+
+【第 4 条 / 共 10 条】
+种子编号（Seed ID）：starter-paper-04
+精准中文品名（Chinese Product Name）：带刻度的夹页式金属书签
+产品识别特征（Product Clue）：薄片上有刻度，端部开有可卡住纸页的夹口。
+类目提示（Category Hint）：文具 / 书签
+主俄语查询词（Primary Russian Query）：металлическая закладка-линейка с зажимом
+备用俄语查询词（Alternative Russian Query）：закладка для книг с линейкой и зажимом
+必须包含词（Required Terms）：закладка
+排除词（Negative Terms）：набор магнитных закладок；портновский метр
+审核状态（Review Status）：example
+
+【第 5 条 / 共 10 条】
+种子编号（Seed ID）：starter-kitchen-05
+精准中文品名（Chinese Product Name）：水龙头挂式海绵沥水篮
+产品识别特征（Product Clue）：挂带绕在龙头底部，篮底带沥水孔，内部可放清洁海绵。
+类目提示（Category Hint）：厨房收纳 / 水槽配件
+主俄语查询词（Primary Russian Query）：подвесная корзинка для губки на кран
+备用俄语查询词（Alternative Russian Query）：держатель для губки на смеситель с отверстиями
+必须包含词（Required Terms）：для губки
+排除词（Negative Terms）：полка для душа；сушилка для тарелок
+审核状态（Review Status）：example
+
+【第 6 条 / 共 10 条】
+种子编号（Seed ID）：starter-table-06
+精准中文品名（Chinese Product Name）：可收拢的十字形锅垫
+产品识别特征（Product Clue）：支臂围绕中央转轴展开承托锅底，收起后各臂平行。
+类目提示（Category Hint）：厨房用品 / 隔热垫
+主俄语查询词（Primary Russian Query）：складная крестообразная подставка под горячее
+备用俄语查询词（Alternative Russian Query）：раздвижная подставка под кастрюлю в форме креста
+必须包含词（Required Terms）：подставка
+排除词（Negative Terms）：прихватка；коврик для выпечки
+审核状态（Review Status）：example
+
+【第 7 条 / 共 10 条】
+种子编号（Seed ID）：starter-garden-07
+精准中文品名（Chinese Product Name）：带独立接水托盘的方形育苗盆
+产品识别特征（Product Clue）：方盆底部有排水孔，盆下有可分离的同形托盘。
+类目提示（Category Hint）：园艺 / 育苗容器
+主俄语查询词（Primary Russian Query）：квадратный горшок для рассады с поддоном
+备用俄语查询词（Alternative Russian Query）：квадратный рассадный горшок с отдельным поддоном
+必须包含词（Required Terms）：с поддоном
+排除词（Negative Terms）：кассета для рассады；подвесное кашпо
+审核状态（Review Status）：example
+
+【第 8 条 / 共 10 条】
+种子编号（Seed ID）：starter-frame-08
+精准中文品名（Chinese Product Name）：背板用三角吊环挂片
+产品识别特征（Product Clue）：三角形可活动的吊环连接一块有固定孔的金属底片。
+类目提示（Category Hint）：装裱配件 / 画框悬挂
+主俄语查询词（Primary Russian Query）：треугольный подвес для фоторамки
+备用俄语查询词（Alternative Russian Query）：треугольная петля для подвешивания рамки
+必须包含词（Required Terms）：для рамки
+排除词（Negative Terms）：настенный кронштейн для телевизора；карабин
+审核状态（Review Status）：example
+
+【第 9 条 / 共 10 条】
+种子编号（Seed ID）：starter-craft-09
+精准中文品名（Chinese Product Name）：透明直角拼布定位尺
+产品识别特征（Product Clue）：透明三角尺面印有网格和角度线，一角为直角，用于布料定位。
+类目提示（Category Hint）：缝纫工具 / 拼布尺
+主俄语查询词（Primary Russian Query）：прозрачная треугольная линейка для пэчворка
+备用俄语查询词（Alternative Russian Query）：угловая линейка для раскроя ткани с сеткой
+必须包含词（Required Terms）：для пэчворка
+排除词（Negative Terms）：транспортир школьный；сантиметровая лента
+审核状态（Review Status）：example
+
+【第 10 条 / 共 10 条】
+种子编号（Seed ID）：starter-office-10
+精准中文品名（Chinese Product Name）：侧开拉链网布文件袋
+产品识别特征（Product Clue）：扁平网布袋沿一侧设拉链开口，文件可平放。
+类目提示（Category Hint）：办公用品 / 文件收纳
+主俄语查询词（Primary Russian Query）：сетчатая папка для документов с боковой молнией
+备用俄语查询词（Alternative Russian Query）：папка-конверт из сетки на молнии для бумаг
+必须包含词（Required Terms）：для документов
+排除词（Negative Terms）：папка на кольцах；пенал для карандашей
+审核状态（Review Status）：example

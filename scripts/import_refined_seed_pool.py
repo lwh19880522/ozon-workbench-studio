@@ -84,10 +84,12 @@ def parse_records(text: str) -> tuple[int, list[dict[str, str]]]:
     return expected_total, records
 
 
-def validate_records(expected_total: int, records: list[dict[str, str]]) -> None:
+def validate_records(expected_total: int, records: list[dict[str, str]], *, required_total: int | None = 5000) -> None:
     required_fields = {"sequence", *FIELD_LABELS.values()}
-    if expected_total != 5000 or len(records) != expected_total:
-        raise ValueError(f"Expected 5000 records, found {len(records)} of declared {expected_total}.")
+    if required_total is not None and expected_total != required_total:
+        raise ValueError(f"Expected {required_total} records, found {len(records)} of declared {expected_total}.")
+    if expected_total < 1 or len(records) != expected_total:
+        raise ValueError(f"Expected {expected_total} positive, sequential records, found {len(records)}.")
 
     missing: list[str] = []
     for index, record in enumerate(records, start=1):

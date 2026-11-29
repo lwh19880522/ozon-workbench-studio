@@ -19,24 +19,22 @@
    powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\verify_ozon_v2_install.ps1
    ```
 
-## 2. 导入你自己的选品种子
+## 2. 准备并导入选品种子
 
-新安装可以空池启动。种子指「想找什么商品」，还没有绑定供应商、售价或平台商品。
+种子记录「要找什么商品」和「用什么俄语搜」。仓库随附 10 款填写示例。用 Excel 或 WPS 选 [CSV 表格](../examples/seed-pack/starter.csv)，喜欢原种子包格式选 [九字段 TXT](../examples/seed-pack/starter.txt)。两份内容相同。
 
-1. 在仓库根目录新建 `private` 文件夹，用表格软件保存 UTF-8 CSV 到 `private\seeds.csv`。下面只有虚构格式示例，请换成你自己的资料。第一行的英文列名要保留。
-   
-   ```csv
-   seed_id,title_or_keyword,product_clue,query_ru,category_hint
-   my-seed-001,示例收纳盒,带盖长方形盒,контейнер с крышкой|коробка с крышкой,收纳用品
-   ```
-2. 每款占一行。`seed_id` 用唯一的字母、数字、短横线或下划线，同一商品以后沿用同一 ID。`product_clue` 填可辨认特征，`query_ru` 填俄语检索词，多组用竖线分开。`category_hint` 可留空。含英文逗号的栏位用双引号包住。
-3. 在仓库根目录执行导入。它先验证整张表，写入忽略目录 `assets\seed_pool\`，报告导入数。导入的是完整候选清单，更新时保留所有仍需使用的行。既有去重、已用及黑名单记录仍按原逻辑生效。批次运转中不要更换种子包。
-   
+1. 新安装可以直接试示例。在仓库根目录打开 PowerShell，执行下面一条命令。要试 TXT，把末尾的 `starter.csv` 改成 `starter.txt`。
+
    ```powershell
-   .\.venv\Scripts\python.exe .\scripts\import_private_seeds.py --source .\private\seeds.csv
+   .\.venv\Scripts\python.exe .\scripts\import_private_seeds.py --source .\examples\seed-pack\starter.csv
+   ```
+2. 要整理自己的商品，先复制选中的模板到仓库下的 `private` 文件夹。看[逐栏填写说明](../examples/seed-pack/README.md)，按一款一行（CSV）或一款一段（TXT）填写，保存为 UTF-8。把上面命令的文件路径换成自己的副本，例如 `.\private\my-seeds.csv`。
+3. 导入成功后，终端会报告条数。**每次导入会替换整个候选池。** 已有业务时，保留仍需要的种子和原编号，等当前批次结束再导入完整清单。已用记录和黑名单继续生效。
+4. 重启工作台并刷新原首页。新安装可以接着绑定店铺、创建第一批。此前已用原版 5000 条专用导入器管理的种子包，更新时继续使用原命令 `.\.venv\Scripts\python.exe .\scripts\import_refined_seed_pool.py --source <文件路径>`，以沿用原有编号。
+
+   ```powershell
    .\.venv\Scripts\python.exe .\scripts\workbench_launcher.py --action restart --no-open
    ```
-4. 刷新原首页。有批次时选原批次恢复，新安装再创建第一批。原版 5000 条专用文本格式仍可用 `scripts/import_refined_seed_pool.py --source <文件>` 导入，一般从小批 CSV 开始即可。
 
 ## 3. 绑定自己的店铺，准备浏览器和生图工具
 
