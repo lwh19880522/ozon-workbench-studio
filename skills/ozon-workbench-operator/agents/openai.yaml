@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ozon 工作台全流程操作"
+  short_description: "从种子池、采集与字段，到生图上传、故障修复和逐款回读验收"
+  default_prompt: "使用 $ozon-workbench-operator，通过 Codex 内置浏览器继续指定批次，复用已有成果，处理所有可推进商品并核验上传结果。"

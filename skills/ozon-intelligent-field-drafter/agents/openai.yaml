@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ozon Intelligent Field Drafter"
+  short_description: "Complete required Ozon fields before upload"
+  default_prompt: "Use $ozon-intelligent-field-drafter to complete required fields first from locked evidence, inspect permitted visual evidence, and hand only evidence-exhausted manual_required_fields to the user before upload."

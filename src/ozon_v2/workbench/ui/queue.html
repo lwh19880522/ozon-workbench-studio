@@ -1,0 +1,7 @@
+<section id="wb-desk" aria-label="批次商品工作区">
+<div class="wb-deck-heading"><div><p class="wb-kicker">批次管理</p><h1>批次工作台</h1></div><div class="wb-metrics"><div><span>商品</span><b id="wb-total">—</b></div><div title="待核 SKU 或上品受阻的商品"><span>需处理</span><b id="wb-review-count">—</b></div><div><span>已建品</span><b id="wb-sent-count">—</b></div></div></div>
+<p id="wb-batch-alert" role="status" hidden></p>
+<div class="wb-deck">
+<section class="wb-hubs"><div class="wb-cap"><h3>批次索引</h3><span id="wb-run-count"></span></div><div id="wb-batches" class="wb-run-list" aria-label="选择批次">正在读取批次…</div><div class="wb-progress"><label for="wb-lock-progress">已锁定 SKU</label><div><b id="wb-locked">—</b> / <span id="wb-lock-total">—</span></div><progress id="wb-lock-progress" max="1" value="0"></progress></div><a class="wb-footlink" href="/batches">查看批次历史 ↗</a></section>
+<section class="wb-queue"><div class="wb-cap"><h3>商品队列</h3><span id="wb-result-count"></span></div><div class="wb-tools"><input id="wb-search" type="search" placeholder="商品、SKU 或商品号" aria-label="搜索当前批次商品"><select id="wb-filter" aria-label="按商品状态筛选"><option value="">全部状态</option></select></div><div id="wb-items" class="wb-items" aria-label="选择商品">等待读取商品队列…</div></section>
+<section class="wb-inspector"><div class="wb-cap"><h3>单品档案</h3><span id="wb-seed-tag"></span></div><div id="wb-detail" aria-live="polite"><p class="wb-empty">选中商品后显示规格和图片。</p></div></section></div></section>

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ozon Product Media Generator"
+  short_description: "Single-thread Ozon gallery generation"
+  default_prompt: "Use $ozon-product-media-generator to process RUN package_id=<id> assignments (claiming with --run-id when scoped to a batch) single-threaded as local-first one-product closures: make two true model calls for new products (verified frozen white-background subject anchor, then one 4x2 grid), immediately crop and validate eight exact 3:4 images with receipts, handle selected-only repairs via repair_request.slot_ids and frozen_sha256, and reassemble that product's slideshow and cover via build-slideshow before stage-media. Keep local-only runs free of external upload; upload a batch only when explicitly running the upload phase after all products are media-ready, or preserve generated media while awaiting exact Ozon binding."

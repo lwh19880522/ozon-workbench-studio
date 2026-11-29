@@ -1,0 +1,68 @@
+{
+  "manifest_version": 3,
+  "name": "Ozon V2 Browser Bridge",
+  "version": "0.1.69",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAzeBfXuM0ee1tBefPW1m43+L6SDEygyHDxW8RuVYfAipMy398b7uJ/penmBWtd645MTaDa6EA65m7Y9TAgwCf74jtv+b6E6y9OQs+kf7taDoPMiabq8MnPSOVbaSUUjAgb1TPSMGv3y38wUeX9yWq34QJTK01B0XSjzHfiy9ZRby6iH4G3ROEYHlaCikczm/KU0SWhWd6cGfhl4mVHUgm3ax66LYaR5X17qBbCo3XVCyjEkYj2118aGQwoDX++2APyCjzXa6c6fuyH3N8MvdcmArg32Va2+LwdTvxXQ3NGJem620LaEflJK9x7dwnJGiZYCS/x9zYgTK8ZYq77wR3IQIDAQAB",
+  "description": "Runs Ozon and user-verified 1688 collection tasks in the current browser session and writes evidence back to the local workbench.",
+  "permissions": [
+    "alarms",
+    "scripting",
+    "storage",
+    "tabs",
+    "windows"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:8765/*",
+    "http://localhost:8765/*",
+    "https://www.ozon.ru/*",
+    "https://ozon.ru/*",
+    "https://*.ozone.ru/*",
+    "https://www.1688.com/*",
+    "https://*.1688.com/*",
+    "https://login.taobao.com/*"
+  ],
+  "action": {
+    "default_title": "Run Ozon V2 Bridge"
+  },
+  "background": {
+    "service_worker": "background_v2.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.1688.com/*",
+        "https://*.1688.com/*",
+        "https://login.taobao.com/*"
+      ],
+      "js": [
+        "bridge_auth.js",
+        "supplier_content.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://www.ozon.ru/*",
+        "https://ozon.ru/*"
+      ],
+      "js": [
+        "bridge_auth.js",
+        "seller_evidence.js",
+        "product_evidence.js",
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "http://127.0.0.1:8765/*",
+        "http://localhost:8765/*"
+      ],
+      "js": [
+        "bridge_auth.js",
+        "workbench_content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

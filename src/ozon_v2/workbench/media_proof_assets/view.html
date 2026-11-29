@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>媒体校样 · Ozon V2</title><style>__STYLE__</style></head>
+<body><div class="app-shell"><aside class="sidebar"><div class="sidebar-brand"><strong>Ozon V2</strong><span>运营工作台</span></div><nav class="sidebar-group" aria-label="工作台导航"><a class="sidebar-link" href="/">工作台</a><a class="sidebar-link" href="/batches">批次记录</a><a class="sidebar-link" href="/products">商品库</a></nav></aside><div class="app-main"><header class="topbar"><strong>Ozon V2 运营工作台</strong><span>媒体校样</span></header>
+<main class="workspace cmp-workspace" data-run="__RUN__">
+  <header class="cmp-heading"><div><div class="cmp-eyebrow">媒体校样</div><h1 id="cmp-title">加载商品…</h1><p id="cmp-subtitle" role="status"></p></div><label class="cmp-select">批次商品<select id="cmp-product" aria-label="切换校样商品" disabled></select></label></header>
+  <div class="cmp-layout" id="cmp-layout" hidden>
+    <section class="cmp-gallery" aria-label="商品照片对照">
+      <header class="cmp-toolbar"><strong id="cmp-frame"></strong><div class="cmp-switch" role="group" aria-label="画布显示方式"><button id="cmp-focus" type="button" aria-pressed="false">单图聚焦</button><button id="cmp-compare" type="button" aria-pressed="true">原图对照</button></div></header>
+      <div class="cmp-stage" tabindex="0" aria-label="图片画布，方向键切图">
+        <button class="cmp-peer" id="cmp-prev" aria-label="上一张" type="button"><img alt="" hidden><span>‹ 上一张</span></button>
+        <div class="cmp-center"><div class="cmp-plate">
+          <img id="cmp-art" alt="" draggable="false" hidden>
+          <div class="cmp-source" id="cmp-source-layer" hidden><img id="cmp-source" alt="锁定供应商规格原图" draggable="false"></div>
+          <span id="cmp-missing" class="cmp-empty" hidden></span>
+          <div class="cmp-divider" id="cmp-divider" aria-hidden="true" hidden><span>‹ ›</span></div>
+          <input id="cmp-range" type="range" min="0" max="100" value="50" step="1" aria-label="原图占比，左右方向键微调，上下方向键切图" hidden>
+        </div><div class="cmp-legend"><span id="cmp-left"></span><span id="cmp-right"></span></div></div>
+        <button class="cmp-peer" id="cmp-next" aria-label="下一张" type="button"><img alt="" hidden><span>下一张 ›</span></button>
+      </div>
+      <div class="cmp-rail-head"><h2>校样序列</h2><button class="cmp-btn" id="cmp-scan" type="button" aria-pressed="false">自动扫描对照</button></div>
+      <div id="cmp-film" class="cmp-film" aria-label="成图底片"></div>
+    </section>
+    <aside class="cmp-details" aria-label="图片记录"><div class="cmp-eyebrow">当前图记录</div>
+      <h2 id="cmp-detail"></h2><p id="cmp-file-state"></p>
+      <dl><div><dt>当前规格</dt><dd id="cmp-spec"></dd></div><div><dt>规格原图</dt><dd id="cmp-origin"></dd></div><div><dt>本地成图</dt><dd id="cmp-count"></dd></div><div><dt>媒体任务</dt><dd id="cmp-task"></dd></div><div><dt>平台图库回读</dt><dd id="cmp-receipt"></dd></div></dl>
+      <a id="cmp-back" class="cmp-btn" href="/batches/__RUN__/supplier-review">返回商品审核</a><a id="cmp-images" class="cmp-btn" href="/batches/__RUN__/images">图片处理 / 返修</a><a id="cmp-upload" class="cmp-btn" href="/batches/__RUN__/upload">查看上品记录</a>
+    </aside>
+  </div>
+  <div class="cmp-notice" id="cmp-notice" role="status" hidden></div>
+</main></div></div><script>__SCRIPT__</script></body></html>
